@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cheap Flights USA - 50% Off</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #ffffff);
+      color: #333;
+    }
+
+    header {
+      background-color: #0288d1;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    .promo {
+      background-color: #fff8e1;
+      border: 2px dashed #ff6f00;
+      padding: 1.5rem;
+      text-align: center;
+      border-radius: 10px;
+      margin-bottom: 2rem;
+    }
+
+    .promo h2 {
+      margin-top: 0;
+      color: #ff6f00;
+      font-size: 2rem;
+    }
+
+    .flights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .flight-card {
+      background-color: white;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      transition: transform 0.2s;
+    }
+
+    .flight-card:hover {
+      transform: scale(1.03);
+    }
+
+    .flight-card h3 {
+      margin: 0.5rem 0;
+      color: #0288d1;
+    }
+
+    .flight-card p {
+      margin: 0.3rem 0;
+    }
+
+    .discount-tag {
+      background-color: #ff5252;
+      color: white;
+      padding: 0.3rem 0.7rem;
+      border-radius: 5px;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #f1f1f1;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Cheap Flights Across the USA</h1>
+    <p>Take off with up to <strong>50% off</strong> on domestic flights!</p>
+  </header>
+
+  <div class="container">
+    <div class="promo">
+      <h2>Limited Time Offer: 50% Off All Flights!</h2>
+      <p>Book your trip before the end of the month and enjoy huge savings.</p>
+    </div>
+
+    <div class="flights">
+      <div class="flight-card">
+        <h3>New York → Los Angeles</h3>
+        <p>From <strong>$129</strong></p>
+        <span class="discount-tag">50% OFF</span>
+      </div>
+
+      <div class="flight-card">
+        <h3>Chicago → Miami</h3>
+        <p>From <strong>$89</strong></p>
+        <span class="discount-tag">50% OFF</span>
+      </div>
+
+      <div class="flight-card">
+        <h3>San Francisco → Denver</h3>
+        <p>From <strong>$79</strong></p>
+        <span class="discount-tag">50% OFF</span>
+      </div>
+
+      <div class="flight-card">
+        <h3>Houston → Seattle</h3>
+        <p>From <strong>$99</strong></p>
+        <span class="discount-tag">50% OFF</span>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 CheapFlightsUSA.com - All rights reserved.
+  </footer>
+
+</body>
+</html>
